@@ -32,19 +32,19 @@ function Logos() {
     // xl: '600px',
 
     return <Stack direction="row" justifyContent="space-between" alignItems="center">
-        <ImageCard
-            image="/static/Logo_organizatorzy/200-lecie_PW_logo_bez_rozety.png"
-            borderRadius={0}
-            sx={{
-                width: {
-                    xs: '60px',
-                    sm: '88px',
-                    md: '60px',
-                    lg: '88px',
-                    xl: '120px',
-                },
-                filter: dark_mode ? "grayscale(100%) invert(100%)" : "invert(0%)",
-            }}/>
+        {/*<ImageCard*/}
+        {/*    image="/static/Logo_organizatorzy/200-lecie_PW_logo_bez_rozety.png"*/}
+        {/*    borderRadius={0}*/}
+        {/*    sx={{*/}
+        {/*        width: {*/}
+        {/*            xs: '60px',*/}
+        {/*            sm: '88px',*/}
+        {/*            md: '60px',*/}
+        {/*            lg: '88px',*/}
+        {/*            xl: '120px',*/}
+        {/*        },*/}
+        {/*        filter: dark_mode ? "grayscale(100%) invert(100%)" : "invert(0%)",*/}
+        {/*    }}/>*/}
         <ImageCard
             image="/static/Logo_organizatorzy/logo-PW.png"
             borderRadius={0}
@@ -214,9 +214,9 @@ function TextElement() {
         <Box>
             <Translation
                 pl={<CenteredJustified sx={title_small_pl}
-                                       text={["29 – 30.06.2026", "—", "IV", "Międzynarodowa", "Konferencja"]}/>}
+                                       text={["29.06", "–", "30.06.2026", "—", "IV", "Międzynarodowa", "Konferencja"]}/>}
                 en={<CenteredJustified sx={title_small}
-                                       text={["29 – 30.06.2026", "—", "IV", "International", "Conference"]}/>}
+                                       text={["29.06", "–", "30.06.2026", "—", "IV", "International", "Conference"]}/>}
             />
             <Typography variant="lighter" component="p" sx={{
                 textAlign: "justify",

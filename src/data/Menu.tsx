@@ -72,6 +72,11 @@ export const menuTree: MenuTreeItem[] = [
                 name_en: "2025",
                 navigation: urls.previous_editions(2),
             },
+            {
+                name_pl: "2026",
+                name_en: "2026",
+                navigation: urls.previous_editions(3),
+            },
         ],
     },
     {

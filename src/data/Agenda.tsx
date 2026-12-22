@@ -54,7 +54,7 @@ export const agenda: Agenda[] = [
                     {
                         title: "Somactive Art Practice: Embodied Attention as a Methodology for Artistic Researche",
                         speaker: "Bartłomiej Struzik",
-                        institution: "Jan Matejko Academy of Fine Arts in Kraków, Faculty of Sculpture, PolandA",
+                        institution: "Jan Matejko Academy of Fine Arts in Kraków, Faculty of Sculpture, Poland",
                     },
                     {
                         title: "Repair and Memory as Design Tools: Architecture of Care as Experimental Practice",
