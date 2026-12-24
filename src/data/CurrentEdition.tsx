@@ -19,398 +19,82 @@ function Content() {
         <Stack>
             <Typography sx={{fontStyle: "italic"}}>
                 <Translation
-                pl="Architektura powstaje z pamięci, eksperymentu i wyobraźni."
-                en="Architecture emerges from memory, experiment, and imagination."/>
+                    pl="Przekształcanie jest szansą, by zrobić więcej i lepiej z tym, co już istnieje"
+                    en="Transformation is the opportunity to do more and better with what already exists."/>
             </Typography>
             <Typography variant="bolder" sx={{alignSelf: "flex-end", fontStyle: "italic"}}>
-                <Translation
-                    pl="w duchu myśli Aldo Rossiego, inspirowane A Scientific Autobiography (1981)"
-                    en="In the spirit of Aldo Rossi’s thought, inspired by A Scientific Autobiography (1981)."/>
+                Anne Lacaton (2021)
             </Typography>
         </Stack>
         <br/>
-        <Paragraph
-            pl={"Architektura to jedna z najbardziej złożonych dziedzin sztuk użytkowych. Nie sprowadza się wyłącznie do kształtowania formy i rozmieszczenia funkcji; obejmuje również testowanie relacji między przestrzenią, działaniem a użytkownikiem. W działaniach projektowych w centrum zawsze znajduje się człowiek, a każdy projekt – w pewnym stopniu – stanowi proces eksperymentalny."}
-            en={"Architecture is one of the most complex fields of applied arts. It cannot be reduced merely to shaping form and arranging functions; it also involves testing the relationships between space, action, and the user. In design practice, the human being is always at the center, and every project – to some extent – constitutes an experimental process."}
-        />
-        <Paragraph
-            pl={"Traktowana jako pole eksperymentu, architektura wraz ze swoim obszarem oddziaływania przestaje być jedynie statycznym obiektem, a staje się przestrzenią zdarzeń. W takim ujęciu eksperyment pozwala ujawniać napięcia pomiędzy tym, co zaprojektowane, a tym, jak przestrzeń jest faktycznie użytkowana. Może także pełnić rolę narzędzia badania granic dyscypliny, prowokowania nowych sposobów doświadczania i współdzielenia przestrzeni oraz pogłębiania rozumienia rzeczywistości, która często przekracza materialne i pragmatyczne założenia projektowe."}
-            en={"When treated as a field of experimentation, architecture and its sphere of influence cease to be only static objects and become spaces of events. In this perspective, experimentation reveals tensions between what is designed and how space is actually used. It may also serve as a tool for examining the boundaries of the discipline, provoking new ways of experiencing and sharing space, and deepening the understanding of reality, which often exceeds material and pragmatic design assumptions."}
-        />
-        <Paragraph
-            pl={"W obliczu wyzwań klimatycznych i społecznych konieczne staje się reinterpretowanie pojęcia eksperymentu jako poszukiwania równowagi między technologią, ekologią i etyką. W tym kontekście na nowo aktualizuje się witruwiańska triada – trwałości, użyteczności i piękna – organizując proces projektowy: od testowania granic konstrukcji (firmitas), przez redefinicję funkcji (utilitas), po rozwój estetyki i symboliki (venustas). Architektura zrównoważona, pracująca w obiegu zamkniętym i oparta na zasadach cyrkularności, stanowi przykład eksperymentu etycznego redefiniującego odpowiedzialność twórcy. Prototypy, instalacje i pawilony – jako laboratoria idei – ujawniają szczególną relację między „eksperymentem w przestrzeni” a „przestrzenią eksperymentu”. Każdy eksperyment architektoniczny funkcjonuje w dialogu z kontekstem: krajobrazem, historią i wspólnotą, nie negując tradycji, lecz twórczo ją reinterpretując. Ostatecznym wyzwaniem architektury jest tworzenie eksperymentów służących człowiekowi – przestrzeni znaczących, funkcjonalnych, etycznych i zakorzenionych w świecie."}
-            en={"In the face of climatic and social challenges, it becomes necessary to reinterpret the notion of experiment as a search for balance between technology, ecology, and ethics. In this context, the Vitruvian triad – durability, utility, and beauty – gains renewed relevance, structuring the design process: from testing structural limits (firmitas), through redefining function (utilitas), to the development of aesthetics and symbolism (venustas). Sustainable architecture, operating within a closed loop and based on circular principles, is an example of an ethical experiment that redefines the designer’s responsibility. Prototypes, installations, and pavilions – as laboratories of ideas − reveal a distinct relationship between the “experiment in space” and the “space of experiment.” Each architectural experiment functions in dialogue with its context: the landscape, history, and community − not rejecting tradition, but creatively reinterpreting it. Ultimately, the challenge of architecture is to create experiments that serve the human being − spaces that are meaningful, functional, ethical, and rooted in the world."}
-        />
-        <Translation
-            variant= "cardTitle"
-            en="1. EXPERIMENT IN ARCHITECTURE – MICRO-WORLDS OF INNOVATION"
-            pl="1. EKSPERYMENT W ARCHITEKTURZE – MIKROŚWIATY INNOWACJI"/>
-        <Paragraph
-            pl={
-                "Architektura od początku swojego funkcjonuje jako dziedzina eksperymentu, oparta na nieustannym poszukiwaniu nowych sposobów kształtowania przestrzeni odpowiadających zmieniającym się potrzebom człowieka. Eksperyment architektoniczny obejmuje nie tylko formę, lecz przede wszystkim relacje między człowiekiem, środowiskiem i technologią, które determinują jakość przestrzeni."
-            }
-            en={
-                "Architecture has, from the very beginning, functioned as a field of experimentation, grounded in the continuous search for new ways of shaping space that respond to the evolving needs of people. Architectural experiment encompasses not only form, but above all the relationships between humans, the environment, and technology − relationships that determine the quality of space."
-            }
-        />
-        <Paragraph
-            pl={
-                "Przekraczanie granic materiałowych, konstrukcyjnych i technologicznych stanowi fundament rozwoju architektury. Eksperyment z materiałem – jego fakturą, ciężarem, transparentnością czy trwałością – otwiera nowe możliwości projektowe. Eksperyment z formą umożliwia poszukiwanie innowacyjnych układów przestrzennych oraz redefinicję relacji między bryłą, światłem i krajobrazem. Z kolei operowanie światłem staje się narzędziem budowania atmosfery, wzmacniania percepcji i symboliki miejsca. Eksperymentowanie z funkcją pozwala przełamywać tradycyjne podziały programowych, prowadząc do tworzenia przestrzeni elastycznych, hybrydowych i wielozadaniowych, odpowiadających zmieniającym się modelom życia i wspólnotowości. Najważniejszym eksperymentem architektury pozostaje jednak samo tworzenie przestrzeni – rozumiane jako próba kształtowania zachowań, doświadczeń i sposobów współistnienia użytkowników."
-            }
-            en={
-                "Pushing the boundaries of materials, structures, and technologies forms the foundation of architectural development. Experimentation with material − its texture, weight, transparency, or durability − opens new design possibilities. Experimentation with form enables the exploration of innovative spatial configurations and the redefinition of relations between volume, light, and landscape. Working with light becomes a tool for creating atmosphere, enhancing perception, and enriching the symbolism of place. Experimenting with function allows us to break traditional programmatic divisions, leading to flexible, hybrid, and multi-purpose spaces that respond to changing models of living and community. Yet the most important architectural experiment remains the act of creating space itself − understood as an attempt to shape behaviours, experiences, and ways of coexistence among users.\n"
-            }
-        />
-        <Translation
-            variant= "cardTitle"
-            en="2. EXPERIMENT IN URBANISM – LABORATORY: CITY"
-            pl="2. EKSPERYMENT W URBANISTYCE – LABORATORIUM: MIASTO"/>
-        <Paragraph
-            pl={
-                "Eksperyment w odniesieniu do miasta możne obejmować zarówno proces „pisania” jego struktury przestrzennej, jak i „odczytywania” jej różnorodnego oddziaływania. Te dwa kluczowe sposoby podejścia do tematu należy rozpatrywać w różnych skalach: całych jednostek urbanistycznych, wydzielonych zespołów zabudowy lub wybranych fragmentów miejskiej przestrzeni publicznej."
-            }
-            en={
-                "Experimentation in relation to the city may involve both the process of writing its spatial structure and reading the diverse impacts it generates. These two key approaches must be considered at different scales: entire urban units, selected building complexes, or specific fragments of public urban space."
-            }
-        />
-        <Paragraph
-            pl={
-                "Działania urbanistyczne polegające na tworzeniu modelowych rozwiązań – układów budynków, dzielnic wystawowych czy prototypowych układów funkcjonalno-przestrzennych – stanowią poligon doświadczalny, którego efekty mogą być powielane i stanowić sprawdzoną odpowiedź na zagadnienia w innych miejscach. W podobny sposób można spojrzeć na konkursy architektoniczno – urbanistyczne, będące eksperymentalnymi poszukiwaniami optymalnego wzorów środowiska zamieszkiwania oraz najlepiej zorganizowanych i zagospodarowanych przestrzeni wspólnych."
-            }
-            en={
-                "Urban design activities that create model solutions – building layouts, exhibition districts, or prototype functional-spatial systems – act as testing grounds whose results may be replicated and serve as proven answers to similar challenges elsewhere. In a similar way, architecturalurban competitions can be viewed as experimental searches for optimal living environments and well-organized, well-designed shared spaces."
-            }
-        />
-
-        <Paragraph
-            pl={
-                "Z kolei „odczytywanie” przestrzeni miejskiej – jej oddziaływania poprzez formę, funkcjonowanie i znaczenie ukrytych kodów kulturowych – wymaga zastosowania bogatego i wielodziedzinowego aparatu badawczego. Pozwala on konfrontować tradycyjne teorie urbanistyczne z wiedzą pozyskiwaną dzięki współczesnym technikom psychologii poznawczej, kognitywistyki i neurobiologii."
-            }
-            en={
-                "Conversely, reading urban space – its impact through form, functioning, and the meaning of hidden cultural codes − requires a rich, multidisciplinary research toolkit. It enables us to confront traditional urban theories with knowledge acquired through contemporary methods in cognitive psychology, cognitive science, and neurobiology."
-            }
-        />
-        <Translation
-            variant= "cardTitle"
-            en="3. EXPERIMENT IN EDUCATION – THE SPACE OF LEARNING THROUGH ACTION"
-            pl="3. EKSPERYMENT W EDUKACJI – PRZESTRZEŃ UCZENIA SIĘ POPRZEZ DZIAŁANIE"/>
-        <Paragraph
-            pl={
-                "Eksperyment projektowy stanowi kluczowe narzędzie kształtowania krytycznego myślenia w edukacji architektonicznej. Świadome testowanie rozwiązań umożliwia studentom nie tylko generować alternatywne koncepcje, ale również analizować, kwestionować i redefiniować zastane paradygmaty projektowe."
-            }
-            en={
-                "Design experimentation is a key tool in shaping critical thinking within architectural education. Conscious testing of solutions enables students not only to generate alternative concepts, but also to analyse, question, and redefine existing design paradigms."
-            }
-        />
-        <Paragraph
-            pl={
-                "Najpełniejszy wymiar eksperyment osiąga w środowisku interdyscyplinarnym, w którym spotykają się odmienne metodologie, języki i narzędzia badawcze. To właśnie na styku różnych obszarów wiedzy powstają najbardziej innowacyjne strategie dydaktyczne. Emergentne technologie – narzędzia cyfrowe, symulacje, algorytmiczne generowanie form, prototypowanie addytywne czy automatyzacja procesów – przekształcają tradycyjny sposób rozumienia procesu projektowego. Adepci sztuki architektury mogą równocześnie eksplorować idee i testować ich materialną wykonalność."
-            }
-            en={
-                "Experiment reaches its fullest dimension in an interdisciplinary environment where different methodologies, languages, and research tools meet. It is at the intersection of diverse fields of knowledge that the most innovative didactic strategies emerge. Emerging technologies – digital tools, simulations, algorithmic form generation, additive prototyping, and process automation – are transforming the traditional understanding of the design process. Students of architecture can simultaneously explore ideas and test their material feasibility."
-            }
-        />
-        <Paragraph
-            pl={
-                "Eksperymentowanie staje się nie tylko metodą dydaktyczną, lecz całościową strategią kształcenia: narzędziem przełamywania schematów, pogłębiania rozumienia złożonych zależności przestrzennych i konstrukcyjnych oraz rozwijanie krytycznego i refleksyjnego podejścia do projektowania w dynamicznie zmieniającym się środowisku architektonicznym. Jednocześnie każde działanie eksperymentalne powinno być zakorzenione w etyce i odpowiedzialnej praktyce – refleksji nad wpływem projektów na środowisko, lokalne społeczności i dziedzictwo kulturowe."
-            }
-            en={
-                "Experimentation thus becomes not only a teaching method, but a comprehensive educational strategy: a tool for breaking established patterns, deepening the understanding of complex spatial and structural relationships, and fostering a critical and reflective approach to design in a dynamically changing architectural landscape. At the same time, every experimental action should be rooted in ethics and responsible practice – in reflection on the impact of design on the environment, local communities, and cultural heritage."
-            }
-        />
-        <Translation
-            variant= "cardTitle"
-            en="4. EXPERIMENT IN THE SERVICE OF SOCIETY"
-            pl="4. EKSPERYMENT W SŁUŻBIE SPOŁECZEŃSTWA"/>
-        <Paragraph
-            pl={
-                "Współczesne środowisko życia człowieka – miasto – funkcjonuje jako złożony system, w którym architektura i urbanistyka integrują potrzeby mieszkańców z wyzwaniami ekologicznymi, społecznymi i infrastrukturalnymi, przy zachowaniu spójności przestrzennej. Tymczasowe interwencje, prototypy oraz działania oddolne umożliwiają testowanie nowych form użytkowania i współistnienia, dostarczając wiedzy wspierającej procesy projektowe i planistyczne."
-            }
-            en={
-                "The contemporary human living environment – the city – functions as a complex system in which architecture and urban planning integrate inhabitants’ needs with ecological, social, and infrastructural challenges while maintaining spatial coherence. Temporary interventions, prototypes, and grassroots initiatives make it possible to test new forms of use and coexistence, providing knowledge that supports design and planning processes."
-            }
-        />
-        <Paragraph
-            pl={
-                "Architektura nie jest wyłącznie obiektem fizycznym – stanowi również platformę dialogu, współtworzenia praktyk miejskich i kształtowania narracji społecznych. W tym kontekście eksperyment staje się narzędziem uczenia się, komunikacji i budowania współodpowiedzialności."
-            }
-            en={
-                "Architecture is not merely a physical object – it is also a platform for dialogue, co-creation of urban practices, and the shaping of social narratives. In this context, experiment becomes a tool for learning, communication, and building shared responsibility."
-            }
-        />
-        <Paragraph
-            pl={
-                "Dzięki temu możliwa jest adaptacja miasta do zmieniających się potrzeb mieszkańców przy zachowaniu jego czytelnej struktury i jakości przestrzeni publicznych. Społeczny wymiar eksperymentu otwiera przestrzeń do refleksji, badań i prezentacji nowych podejść projektowych oraz nowych modeli współtworzenia przestrzeni miejskich."
-            }
-            en={
-                "This enables the city to adapt to the changing needs of its inhabitants while preserving its legible structure and the quality of public spaces. The social dimension of experimentation opens a space for reflection, research, and the presentation of new design approaches and new models for co-creating urban environments."
-            }
-        />
-
         <Box>
-            <Translation pl={"KOMITET NAUKOWY KONFERENCJI"} en={"CONFERENCE SCIENTIFIC COMMITTEE"}/>
+            <Translation pl={"TERMIN I MIEJSCE"} en={"DATE AND VENUE"}/>
             <StandardList>
                 <Translation
-                    pl={"Anna Maria Wierzbicka – dr hab. inż. arch., prof. PW; Wydział Architektury Politechniki Warszawskiej – przewodnicząca komitetu naukowego"}
-                    en={"Anna Maria Wierzbicka – DSc, PhD, Eng. Arch., Associate Professor; Faculty of Architecture, Warsaw University of Technology – chairwoman of the Scientific Committee"}/>
+                    pl={"27 czerwca 2027 – otwarcie Pawilonu Relacji w Łazienkach Królewskich w Warszawie"}
+                    en={"27 June 2027 – opening of the Pavilion in the Royal Łazienki gardens in Warsaw"}/>
                 <Translation
-                    pl={"Agata Bonenberg – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Poznańskiej"}
-                    en={"Agata Bonenberg – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Poznan University of Technology"}/>
-                <Translation
-                    pl={"Wojciech Bonenberg – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Poznańskiej"}
-                    en={"Wojciech Bonenberg – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Poznan University of Technology"}/>
-                <Translation
-                    pl={"Bohdan Cherkes – prof. dr hab. inż. аrch.; Instytut Architektury i Designu, Narodowy Uniwersytet „Politechnika Lwowska\"(Lwów, Ukraina)"}
-                    en={"Bohdan Cherkes – Professor, DSc, PhD, Eng. Arch.; Institute of Architecture and Design, Lviv Polytechnic National University"}
-                />
-                < Translation
-                    pl={"Yurii Dyba – prof. dr hab. inż. аrch.; Dyrektor Instytutu Architektury i Designu, Uniwersytet Narodowy Politechnika Lwowska (Lwów, Ukraina)"}
-                    en={"Yurii Dyba – Professor, DSc, PhD, Eng. Arch.; Director of the Institute of Architecture and Design, Lviv Polytechnic National University"}
-                />
-                <Translation
-                    pl={"Viktor Greshta – prof. dr. hab. inż.; Rektor, Narodowy Uniwersytet „Politechnika Zaporoska (Zaporoże, Ukraina)"}
-                    en={"Viktor Greshta – Professor, DSc, PhD, Eng.; Rector of Zaporizhzhia Polytechnic National University"}
-                />
-                <Translation
-                    pl={"Barbara Gronostajska – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Wrocławskiej"}
-                    en={"Barbara Gronostajska – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Wrocław University of Science and Technology"}/>
-                <Translation
-                    pl={"Sławomir Gzell – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Sławomir Gzell – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Krzysztof Ingarden – prof. dr hab. inż. arch.; Wydział Architektury i Sztuk Pięknych, Uniwersytet Andrzeja Frycza Modrzewskiego"}
-                    en={"Krzysztof Ingarden – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture and Fine Arts, Andrzej Frycz Modrzewski Krakow University"}/>
-                <Translation
-                    pl={"Magdalena Maria Jagiełło – Kowalczyk – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Krakowskiej"}
-                    en={"Magdalena Maria Jagiełło–Kowalczyk – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Cracow University of Technology"}/>
-                <Translation
-                    pl={"Prot Jarnuszkiewicz – profesor sztuk plastycznych; Akademia Sztuk Pięknych w Warszawie"}
-                    en={"Prot Jarnuszkiewicz – Professor, DSc, PhD; Academy of Fine Arts in Warsaw"}/>
-                <Translation
-                    pl={"Oleksandr Kashchenko – prof. dr hab. inż. arch.; Dziekan Wydziału Architektury, Kijowski Narodowy Uniwersytet Budownictwa i Architektury (Kijów, Ukraina)"}
-                    en={"Oleksandr Kashchenko – Professor, DSc, PhD, Eng. Arch.; Institute of Architecture and Design, Lviv Polytechnic National University"}/>
-                <Translation
-                    pl={"Magdalena Kozień-Woźniak – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Krakowskiej"}
-                    en={"Magdalena Kozień-Woźniak – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Cracow University of Technology"}/>
-                <Translation
-                    pl={"Tomasz Kozłowski – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Krakowskiej"}
-                    en={"Tomasz Kozłowski – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Cracow University of Technology"}/>
-                <Translation
-                    pl={"Yuriy Kryvoruchko – prof. dr hab. inż. arch.; Instytut Architektury i Designu, Narodowy Uniwersytet, Politechnika Lwowska (Lwów, Ukraina)"}
-                    en={"Yuriy Kryvoruchko – Professor, DSc, PhD, Eng. Arch.; Institute of Architecture and Design, Lviv Polytechnic National University"}/>
-                <Translation
-                    pl={"Konrad Kucza-Kuczyński – prof. dr hab. inż. arch; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Konrad Kucza-Kuczyński – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Krzysztof Olszewski – prof. dr hab.; arch.; Wydział Sztuki Mediów, Akademia Sztuk Pięknych w Warszawie"}
-                    en={"Krzysztof Olszewski – Professor, DSc, PhD; Arch.; Faculty of Media Art, Academy of Fine Arts in Warsaw"}/>
-                <Translation
-                    pl={"Błażej Ostoja Lniski – prof. dr hab.; Rektor Akademii Sztuk Pięknych w Warszawie"}
-                    en={"Błażej Ostoja Lniski – Professor, DSc, PhD; Rector of Academy of Fine Arts in Warsaw"}/>
-                <Translation
-                    pl={"Piotr Lorens – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Gdańskiej"}
-                    en={"Piotr Lorens – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Gdańsk University of Technology"}/>
-                <Translation
-                    pl={"Marek Pabich – prof. dr hab. inż. arch.; Wydział Budownictwa, Architektury i Inżynierii Środowiska Politechniki Łódzkiej"}
-                    en={"Marek Pabich – Professor, DSc, PhD, Eng. Arch.; Faculty of Civil, Architecture, and Environmental Engineering, Lodz University of Technology"}/>
-                <Translation
-                    pl={"Jan Rabiej – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Śląskiej"}
-                    en={"Jan Rabiej – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Silesian University of Technology"}/>
-                <Translation
-                    pl={"Krystyna Solarek – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Krystyna Solarek – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Bolesław Stelmach – prof. dr hab. inż. arch.; Dyrektor Narodowego Instytutu Architektury i Urbanistyki"}
-                    en={"Bolesław Stelmach – Professor, DSc, PhD, Eng. Arch.; Director of the National Institute of Architecture and Urban Planning"}/>
-                <Translation
-                    pl={"Viktor Shtets – prof. dr art.; Instytut Architektury i Designu, Narodowy Uniwersytet, Politechnika Lwowska (Lwów, Ukraina)"}
-                    en={"Viktor Shtets – Professor, DSc in Art; Institute of Architecture and Design, Lviv Polytechnic National University"}/>
-                <Translation
-                    pl={"Jerzy Uścinowicz – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Białostockiej"}
-                    en={"Jerzy Uścinowicz – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Bialystok University of Technology"}/>
-                <Translation
-                    pl={"Valeriy Tovbych – prof. dr hab. inż. arch.; Wydział Architektury, Kijowski Narodowy Uniwersytet Budownictwa i Architektury (Kijów, Ukraina)"}
-                    en={"Valeriy Tovbych – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Kyiv National University of Building and Architecture"}/>
-                <Translation
-                    pl={"Beata Joanna Gawryszewska – dr hab. inż. arch. kraj., prof. SGGW; Szkoła Główna Gospodarstwa Wiejskiego w Warszawie"}
-                    en={"Beata Joanna Gawryszewska – DSc, PhD, Eng. in landscape arch., Associate Professor. Warsaw University of Life Sciences"}/>
-                <Translation
-                    pl={"Marcin Goncikowski – dr hab. inż. arch.; prof. PW; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Marcin Goncikowski – DSc, PhD, Eng. Arch., Associate Professor; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Jerzy Grochulski, dr hab. inż. arch.; prof. PW; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Jerzy Grochulski – DSc, PhD, Eng. Arch., Associate Professor; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Janina Zaczek-Peplinska - dr inż. hab. profesor PW, Wydział Geodezji i Kartografii Politechniki Warszawskiej"}
-                    en={"Janina Zaczek-Peplinska - DSc, PhD, Eng., Associate Professor, Faculty of Geodesy and Cartography, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Krzysztof Koszewski – dr hab. inż. arch.; Dziekan Wydziału Architektury Politechniki Warszawskiej"}
-                    en={"Krzysztof Koszewski – DSc, PhD, Eng. Arch., Dean of the Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Andrij Markovskyi – dr hab. arch.; Narodowa Akademia Sztuk Pięknych i Architektury Ukrainy (Kijów, Ukraina)"}
-                    en={"Andrij Markovskyi – DSc, PhD, Arch., National Academy of Fine Arts and Architecture, Kyiv, Ukraine"}/>
-                <Translation
-                    pl={"Grzegorz Nawrot – dr hab. inż. arch., prof. WAPŚ; Wydział Architektury Politechniki Śląskiej"}
-                    en={"Grzegorz Nawrot – DSc, PhD, Eng. Arch., Associate Professor; Faculty of Architecture, Silesian University of Technology"}/>
-                <Translation
-                    pl={"Mirosław Orzechowski – dr hab. inż. arch., prof. PW; Prodziekan ds. Studiów Wydziału Architektury Politechniki Warszawskiej"}
-                    en={"Mirosław Orzechowski – DSc, PhD, Eng. Arch., Associate Professor; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Bogusław Podhalański – dr hab. inż. arch. prof. ANS; Akademia Nauk Stosowanych w Nowym Targu"}
-                    en={"Bogusław Podhalański – DSc, PhD, Eng. Arch., Associate Professor; University of Applied Sciences in Nowy Targ"}/>
-                <Translation
-                    pl={"Kinga Racoń-Leja – dr hab. inż. arch., prof. PK; Wydział Architektury Politechniki Krakowskiej"}
-                    en={"Kinga Racoń-Leja – DSc, PhD, Eng. Arch., Associate Professor; Faculty of Architecture, Cracow University of Technology"}/>
-                <Translation
-                    pl={"Karolina Tulkowska-Słyk– dr hab. inż. arch., prof. PW; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Karolina Tulkowska-Słyk – DSc, PhD, Eng. Arch., Associate Professor; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Oleksandr Chyzhevsky – dr inż. arch.; Przewodniczący Narodowego Związku Architektów Ukrainy (Kijów, Ukraina)"}
-                    en={"Oleksandr Chyzhevsky – PhD, Eng. Arch.; Chairman of the National Union of Architects of Ukraine"}/>
-                <Translation
-                    pl={"Ewelina Gawell – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Ewelina Gawell – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Michał Gołębiewski – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Michał Gołębiewski – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Renata Jóźwik – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Renata Jóźwik – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Jerzy Łątka – dr inż. arch.; Wydział Architektury Politechniki Wrocławskiej"}
-                    en={"Jerzy Łątka – PhD, Eng. Arch.; Faculty of Architecture, Wrocław University of Science and Technology"}/>
-                <Translation
-                    pl={"Maciej Miłobędzki - dr inż. arch.; Prodziekan ds. Rozwoju Wydziału Architektury Politechniki Warszawskiej"}
-                    en={"Maciej Miłobędzki - PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Anita Orchowska – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Anita Orchowska – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Marianna Otmianowska – dr; dyrektor Muzeum Łazienki Królewskie w Warszawie"}
-                    en={"Marianna Otmianowska – PhD; director of the Royal Łazienki Museum in Warsaw"}/>
-                <Translation
-                    pl={"Andrzej Skalimowski – dr, kierownik Działu Naukowego Narodowego Instytutu Architektury i Urbanistyki"}
-                    en={"Andrzej Skalimowski – PhD, Head of the Scientific Department of the National Institute of Architecture and Urban Planning"}/>
-                <Translation
-                    pl={"Maciej Skaza - dr inż. arch.; Wydział Architektury Politechniki Krakowskiej"}
-                    en={"Maciej Skaza - PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Anna Tofiluk – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Anna Tofiluk – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Paweł Trębacz – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Paweł Trębacz – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Justyna Zdunek-Wielgołaska – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Justyna Zdunek-Wielgołaska – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Kinga Zinowiec-Cieplik – dr inż. arch. krajobrazu; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Kinga Zinowiec-Cieplik – PhD, Eng. in landscape arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Oleksandr Baranovskyi – architekt, koordynator projektów Narodowego Stowarzyszenia Architektów Ukrainy (Kijów, Ukraina)"}
-                    en={"Oleksandr Baranovskyi – architect, project coordinator of the National Union of Architects of Ukraine"}/>
-                <Translation
-                    pl={"Kamilla Pereta – zastępca dyr. Muzeum Łazienki Królewskie w Warszawie"}
-                    en={"Kamilla Pereta – deputy director of the Royal Łazienki Museum in Warsaw"}/>
+                    pl={"28–29 czerwca 2027 – obrady konferencyjne: Muzeum Łazienki Królewskie w Warszawie i Akademia Sztuk Pięknych w Warszawie"}
+                    en={"28–29 June 2027 – conference proceedings: The Royal Łazienki Museum in Warsaw and The Academy of Fine Arts in Warsaw"}/>
             </StandardList>
         </Box>
-        <Box>
-            <Translation pl={"KOMITET ORGANIZACYJNY KONFERENCJI"} en={"CONFERENCE ORGANISING COMMITTEE"}/>
-            <StandardList>
-                <Translation
-                    pl={"Anna Maria Wierzbicka – dr hab. inż. arch., prof. PW; Wydział Architektury Politechniki Warszawskiej – przewodnicząca komitetu organizacyjnego"}
-                    en={"Anna Maria Wierzbicka – DSc, PhD, Eng. Arch., Associate Professor; Faculty of Architecture, Warsaw University of Technology – chairwoman of the Scientific Committee"}/>
-                <Translation
-                    pl={"Konrad Kucza-Kuczyński – prof. dr hab. inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Konrad Kucza-Kuczyński – Professor, DSc, PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Krzysztof Olszewski – prof. dr hab.; arch.; Wydział Sztuki Mediów, Akademia Sztuk Pięknych w Warszawie"}
-                    en={"Krzysztof Olszewski – Professor, DSc, PhD; Arch.; Faculty of Media Art, Academy of Fine Arts in Warsaw"}/>
-                <Translation
-                    pl={"Anita Orchowska – dr inż. arch.; Prodziekan ds. Studenckich Wydziału Architektury Politechniki Warszawskiej"}
-                    en={"Anita Orchowska – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Michał Gołębiewski – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Michał Gołębiewski – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Renata Jóźwik – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Renata Jóźwik – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Paulina Lis-Meldner – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Paulina Lis-Meldner – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Hanna Malik-Trocha – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Hanna Malik-Trocha – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Mateusz Płoszaj-Mazurek – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Mateusz Płoszaj-Mazurek – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Marcin Strzała - dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Marcin Strzała – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Anna Tofiluk – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Anna Tofiluk – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Paweł Trębacz – dr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Paweł Trębacz – PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Kinga Zinowiec-Cieplik – dr inż. arch.; krajobrazu; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Kinga Zinowiec-Cieplik – PhD, Eng. in landscape arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Małgorzata Benedek – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                en={"Małgorzata Benedek – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Magdalena Duda – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej, sekretarz konferencji"}
-                    en={"Magdalena Duda – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology, Conference Secretary"}/>
-                <Translation
-                    pl={"Wiktor Gago – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Wiktor Gago – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Paweł Grobelny – dr; Wydział Wzornictwa, Akademia Sztuk Pięknych w Warszawie"}
-                    en={"Paweł Grobelny – PhD in Arts; Faculty of Graphic Arts, Academy of Fine Arts in Warsaw"}/>
-                <Translation
-                    pl={"Anita Kacprzyk – Kierowniczka Działu Marketingu, Muzeum Łazienki Królewskie w Warszawie"}
-                    en={"Anita Kacprzyk – Head of the Marketing Department, Royal Łazienki Museum in Warsaw"}/>
-                <Translation
-                    pl={"Martyna Kędrzyńska – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Martyna Kędrzyńska – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Iwona Kalenik – dr sztuki, inż. arch.; Wydział Architektury Wnętrz, Akademia Sztuk Pięknych w Warszawie"}
-                    en={"Iwona Kalenik – PhD in Arts, MSc. Eng. Arch.; Faculty of Interior Design, Academy of Fine Arts in Warsawy"}/>
-                <Translation
-                    pl={"Ewa Maniak – studentka Wydziału Architektury Politechniki Warszawskiej"}
-                    en={"Ewa Maniak – Student at the Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Emilian Nagiel – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Emilian Nagiel – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Marta Nawrocka – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Marta Nawrocka – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Małgorzata Neumann - mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Małgorzata Neumann - MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Małgorzata Nowak-Pieńkowska – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Małgorzata Nowak-Pieńkowska – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Jakub Pieńkowski – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Jakub Pieńkowski – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Ewa Rombalska – mgr inż. arch.; pełnomocnik Dyrektora Narodowego Instytutu Architektury i Urbanistyki"}
-                    en={"Ewa Rombalska – MSc. Eng. Arch.; Director’s Proxy, National Institute of Architecture and Urban Planning"}/>
-                <Translation
-                    pl={"Martyna Rowicka-Michałowska – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Martyna Rowicka-Michałowska – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Filip Strzelecki – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Filip Strzelecki – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Lech Szymborski – mgr inż. arch.; Wydział Architektury Politechniki Warszawskiej"}
-                    en={"Lech Szymborski – MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology"}/>
-                <Translation
-                    pl={"Milena Żakowska – specjalista ds. organizacji wydarzeń w Muzeum Łazienki Królewskie w Warszawie"}
-                    en={"Milena Żakowska – Event Organization Specialist, Royal Łazienki Museum in Warsaw"}/>
-            </StandardList>
-        </Box>
+        <br/>
+        <Paragraph
+            pl={"Europa opiera się na wspólnych fundamentach kulturowych. Nawiązywanie relacji partnerskiej, będące jednym z podstawowych pojęć komunikacji międzyludzkiej, można odnieść nie tylko do więzi między poszczególnymi ludźmi, lecz także do związków między całymi społeczeństwami. Architektura, będąca przejawem kultury narodu, opiera się na komunikacji między członkami społeczeństwa. Wynika zarówno z relacji użytkownika i miejsca, jak i - między zasobami zgromadzonymi w przeszłości a tymi współczesnymi, a także między jednostką a wspólnotą. Architektura wykracza jednak poza wymianę doświadczeń i idei pomiędzy jednostką a społeczeństwem: obejmuje także rozległe relacje międzynarodowe, które mają istotne znaczenie dla samego procesu projektowania. Projektowanie jest bowiem nieustannym budowaniem przekazu znaczeniowego przy jednoczesnym poszukiwaniu równowagi między formą a funkcją, tradycją a nowoczesnością, pamięcią a teraźniejszością. Staje się w ten sposób dialogiem, przestrzenią wyzwań i poszukiwania nowych znaczeń. Wymaga gotowości do przekraczania utrwalonych podziałów w europejskiej przestrzeni kulturowej."}
+            en={"Europe is built on shared cultural foundations. The establishment of a partnership – one of the fundamental concepts of interpersonal communication – can be applied not only to the bonds between individuals, but also to the relationships between entire societies. Architecture, as a manifestation of a nation’s culture, is based on communication between members of society. It stems from both the relationship between the user and the place and the relationship between resources accumulated in the past and those of the present, as well as between the individual and the community. Architecture, however, goes beyond the exchange of experiences and ideas between the individual and society: it also encompasses extensive international relations, which are of significant importance to the design process itself. Design is, in fact, the constant construction of meaning whilst seeking a balance between form and function, tradition and modernity, memory and the present. In this way, it becomes a dialogue, a space for challenges and the search for new meanings. It requires a willingness to transcend established divisions within the European cultural landscape."}
+        />
+        <Paragraph
+            pl={"Ideę konferencji i jej tegoroczny temat, Architektura Wyzwań − Relacje polsko-francuskie, należy odczytywać właśnie w tym kontekście. Wyzwaniem jest nie tylko odpowiedź na problemy klimatyczne, przemiany społeczne czy dostosowanie edukacji architektonicznej do zmian gospodarczych, lecz także zdolność budowania relacji między ludźmi, kulturami i dyscyplinami naukowymi."}
+            en={"The concept behind the conference and this year’s theme, Architecture of Challenges – Polish-French Relations, should be understood precisely in this context. The challenge lies not only in responding to climate issues, social change, or adapting architectural education to economic shifts, but also in building relationships among people, cultures, and academic disciplines."}
+        />
+        <Paragraph
+            pl={"Wielowiekowa tradycja polsko-francuskich relacji architektonicznych i wymiany kulturowej pokazuje, że wzajemne oddziaływanie obu krajów od dawna stanowi źródło inspiracji i twórczych poszukiwań. Przepływ idei, doświadczeń i wzorców sprzyjał rozwojowi nowych koncepcji nie tylko w architekturze, lecz także w kulturze i sztuce. Relacje te, oparte na dwustronnym dialogu, pozostają ważnym bodźcem dla kolejnych pokoleń twórców. Wzajemne oddziaływanie kultury polskiej i francuskiej, zarówno w perspektywie historycznej, jak i współczesnej, znajduje odzwierciedlenie w przenikaniu się idei projektowych, teorii architektury, podejścia do dziedzictwa kulturowego, edukacji architektonicznej oraz praktyki zawodowej. Istotnym punktem odniesienia pozostaje dorobek Eugène’a Viollet-le-Duca, Le Corbusiera, Françoise Choay, Paula Virilio i Henriego Lefebvre’a, których koncepcje wywarły znaczący wpływ na europejską refleksję nad architekturą, miastem i dziedzictwem, także w polskim i francuskim dyskursie architektonicznym."}
+            en={"The centuries-old tradition of Polish-French architectural relations and cultural exchange demonstrate that the mutual influence between the two countries has long been a source of inspiration and creative exploration. The flow of ideas, experiences and models has fostered the development of new concepts not only in architecture, but also in culture and the arts. These relations, based on bilateral dialogue, remain an important stimulus for successive generations of artists. The mutual influence of Polish and French culture, both historically and in the present day, is reflected in the interplay of design ideas, architectural theory, approaches to cultural heritage, architectural education and professional practice. The body of work by Eugène Viollet-le-Duc, Le Corbusier, Françoise Choay, Paul Virilio and Henri Lefebvre remain a key point of reference; their concepts have had a significant influence on European thinking about architecture, the city and heritage, including within Polish and French architectural discourse."}
+        />
+        <Paragraph
+            pl={"Polsko-francuskie powiązania kulturowe znajdują również odzwierciedlenie w sztuce. Roman Opałka (1931–2011), twórca cyklu liczącego do nieskończoności, spędził znaczną część życia we Francji, wnosząc do międzynarodowego dyskursu artystycznego własną refleksję nad czasem i procesem twórczym, zakorzenioną w polskim doświadczeniu kulturowym. Podobną rolę odgrywają inni polscy artyści działający we Francji. Francuscy twórcy z kolei zaznaczają swoją obecność w Polsce poprzez wystawy, instalacje, współpracę z instytucjami kultury, takimi jak Centrum Sztuki Współczesnej Zamek Ujazdowski czy Muzeum Sztuki Nowoczesnej w Warszawie, a także przez realizacje architektoniczne. Kontakty te współkształtują współczesną europejską praktykę artystyczną i architektoniczną."}
+            en={"Polish-French cultural ties are also reflected in the arts. Roman Opałka (1931–2011), the creator of a series extending to infinity, spent a significant part of his life in France, contributing to the international artistic discourse his own reflections on time and the creative process, rooted in the Polish cultural experience. Other Polish artists working in France play a similar role. French artists, in turn, make their presence felt in Poland through exhibitions, installations, collaborations with cultural institutions such as the Ujazdowski Castle Centre for Contemporary Art and the Museum of Modern Art in Warsaw, and architectural projects. These connections help to shape contemporary European artistic and architectural practice."}
+        />
+        <Paragraph
+            pl={"Polska i Francja od wieków współtworzą europejską przestrzeń kulturową. Architektura, urbanistyka i sztuka to obszary, w których te wpływy widać szczególnie wyraźnie: idee i rozwiązania przekraczają granice i przenikają do lokalnych kontekstów."}
+            en={"Poland and France have been shaping the European cultural landscape together for centuries. Architecture, urban planning and art are fields in which these influences are particularly evident: ideas and solutions cross borders and permeate local contexts."}
+        />
+        <Paragraph
+            pl={"Zapraszamy do udziału w rozważaniach nad relacjami polsko-francuskimi w trzech blokach tematycznych:"}
+            en={"We invite you to join us in exploring Polish-French relations across three thematic sections:"}
+        />
+        <Translation
+            variant="cardTitle"
+            pl="1. POLSCY ARCHITEKCI WE FRANCJI – MIGRACJE I EUROPEJSKIE DZIEDZICTWO"
+            en="1. POLISH ARCHITECTS IN FRANCE – MIGRATION AND EUROPEAN HERITAGE"/>
+        <Paragraph
+            pl={"Historia architektury europejskiej to w dużej mierze historia przemieszczających się ludzi i przenoszonych idei. Relacje polsko-francuskie są jednym z wyraźniejszych przykładów tego procesu, trwającego od czasów nowożytnych. Zwłaszcza po powstaniu listopadowym Francja oferowała polskim architektom możliwość kształcenia, pracy i działalności naukowej. Wielu z nich działało na rynku europejskim, nie tracąc przy tym kontaktu z Polską."}
+            en={"The history of European architecture is, to a large extent, a history of people on the move and the exchange of ideas. Polish-French relations are one of the clearest examples of this process, which has been ongoing since the modern era. Particularly following the November Uprising, France offered Polish architects’ opportunities for education, employment and academic work. Many of them were active on the European stage, whilst maintaining contact with Poland."}
+        />
+        <Paragraph
+            pl={"W XX wieku wspólnym językiem architektury stał się modernizm. Mimo dzielącej Europę „żelaznej kurtyny” idee Le Corbusiera, Auguste’a Perreta, Jeana Prouvégo oraz środowiska CIAM docierały do Polski poprzez publikacje, wystawy, kongresy i osobiste kontakty architektów. Polscy architekci nie tylko jednak te idee przyjmowali, lecz także współtworzyli architekturę francuską. Przykładami są dokonania Jerzego Sołtana, który w latach 1945–1949 blisko współpracował z Le Corbusierem w Paryżu i uczestniczył w ważnych powojennych projektach jego pracowni, oraz dzieła Stanisława Fiszera (Stanislas Fiszer, 1935–2025). Od 1972 roku Fiszer prowadził samodzielną działalność projektową głównie we Francji; do jego realizacji należy Centre d’accueil et de recherche des Archives nationales (CARAN) w Paryżu. Zalicza się do nich także Iwona Buczkowska, architektka polskiego pochodzenia, która od lat 70. działa zawodowo we Francji. Jej dorobek obejmuje budynki mieszkalne i edukacyjne, w tym liczne zespoły budownictwa społecznego. Dorobek tych twórców należy zarazem do architektury francuskiej i polskiej, a przez to do wspólnego dziedzictwa europejskiego."}
+            en={"In the 20th century, modernism became the common language of architecture. Despite the ‘Iron Curtain’ dividing Europe, the ideas of Le Corbusier, Auguste Perret, Jean Prouvé and the CIAM circle reached Poland through publications, exhibitions, congresses and personal contacts between architects. However, Polish architects not only embraced these ideas but also contributed to the development of French architecture. Examples include the work of Jerzy Sołtan, who worked closely with Le Corbusier in Paris between 1945 and 1949 and participated in major post-war projects by his studio, and the work of Stanisław Fiszer (Stanislas Fiszer, 1935–2025). From 1972, Fiszer ran his own design practice, mainly in France; his completed projects include the Centre d’accueil et de recherche des Archives nationales (CARAN) in Paris. Among them is Iwona Buczkowska, a Polish-origin architect who has been practising professionally in France since the 1970s. Her body of work includes residential and educational buildings, as well as numerous social housing estates. The work of these architects forms both French and Polish architecture, and thus of our shared European heritage."}
+        />
+        <Translation
+            variant="cardTitle"
+            pl="2. FRANCUSCY ARCHITEKCI I ICH IDEE W POLSCE – HISTORYCZNE RELACJE I TRANSFER WZORCÓW ARCHITEKTONICZNYCH"
+            en="2. FRENCH ARCHITECTS AND THEIR IDEAS IN POLAND – HISTORICAL RELATIONS AND THE TRANSFER OF ARCHITECTURAL STANDARDS"/>
+        <Paragraph
+            pl={"Przenoszenie wiedzy, technologii i wzorców estetycznych z Francji do Polski stanowi istotny element wielowiekowej wymiany kulturowej i architektonicznej między oboma krajami. Proces ten obejmował zarówno bezpośrednią obecność francuskich specjalistów, jak i oddziaływanie francuskiej teorii oraz praktyki architektonicznej na polską myśl o przestrzeni. Odbywał się za pośrednictwem zamówień magnackich, mecenatu dworu królewskiego oraz kontaktów artystycznych i zawodowych, rozwijanych w kolejnych epokach. Już w XVII i XVIII wieku przybywali z Francji architekci, inżynierowie, geometrzy i artyści, którzy współkształtowali polską architekturę, urbanistykę i sztukę ogrodową, włączając Rzeczpospolitą w europejski obieg form. Pierre Ricaud de Tirregaille był autorem jednego z najważniejszych planów Warszawy z 1762 roku, pierwszego dokładnego, pomiarowego planu miasta, dedykowanego Augustowi III. Przy dworze Stanisława Augusta Poniatowskiego działał m.in. Jean-Baptiste Pillement, który w latach 1765–1767 dekorował wnętrza Zamku Królewskiego i Zamku Ujazdowskiego, wprowadził elementy rokokowej ornamentyki i pejzażu. W kolejnych stuleciach, także w czasie zaborów i po II wojnie światowej, wpływ francuski przenosił się do Polski coraz częściej poprzez idee, teorię miasta i kształcenie, a nie tylko przez bezpośrednią obecność francuskich twórców."}
+            en={"The transfer of knowledge, technology and aesthetic models from France to Poland constitutes a significant element of the centuries-long cultural and architectural exchange between the two countries. This process involved both the direct presence of French specialists and the influence of French architectural theory and practice on Polish thinking about space. It took place through commissions from the magnates, the patronage of the royal court, and artistic and professional contacts developed over successive eras. As early as the 17th and 18th centuries, architects, engineers, surveyors and artists arrived from France, helping to shape Polish architecture, urban planning and garden design, and integrating the Polish-Lithuanian Commonwealth into the European circulation of styles. Pierre Ricaud de Tirregaille was the author of one of the most important plans of Warsaw from 1762, the first accurate, survey-based plan of the city, dedicated to Augustus III. Among those working at the court of Stanisław August Poniatowski was Jean-Baptiste Pillement, who, between 1765 and 1767, decorated the interiors of the Royal Castle and Ujazdowski Castle, introducing elements of Rococo ornamentation and landscape design. In the centuries that followed, including during the Partitions and after the Second World War, French influence spread to Poland increasingly through ideas, urban theory and education, rather than solely through the direct presence of French artists."}
+        />
+        <Translation
+            variant="cardTitle"
+            pl="3. WSPÓŁCZESNE KIERUNKI WSPÓŁPRACY W ARCHITEKTURZE I EDUKACJI"
+            en="3. CONTEMPORARY DIRECTIONS IN CO-OPERATION IN ARCHITECTURE AND EDUCATION"/>
+        <Paragraph
+            pl={"Wspólne dziedzictwo i długa tradycja współpracy stanowią naturalne podstawy dla nowych form partnerstwa. Dziś współpraca naukowa i projektowa jest potrzebna przy ochronie dziedzictwa, przekształcaniu miast i kształceniu architektów – nie tylko jako odpowiedź na zewnętrzne presje, lecz przede wszystkim jako świadoma kontynuacja wcześniejszych wymian. W odróżnieniu od dawnych transferów, zwykle jednokierunkowych, obecne kontakty mają charakter dialogu, w którym obie strony są jednocześnie nadawcą i odbiorcą. W centrum uwagi znajdują się programy Unii Europejskiej (w tym Nowy Europejski Bauhaus), wspólne projekty badawcze, mobilność studentów i kadry oraz nowe metody kształcenia. Szczególne miejsce zajmują polsko-francuskie partnerstwa akademickie: zespoły projektowe, warsztaty, szkoły letnie, programy podwójnych doktoratów oraz wymiana między uczelniami, instytucjami kultury i środowiskami zawodowymi. Żywa pozostaje refleksja nad przekształcaniem istniejących zasobów, od doktryny Viollet-le-Duca i myśli Françoise Choay po podejście z motta konferencji. Współpraca obejmuje również międzynarodowe konkursy i projekty."}
+            en={"A shared heritage and a long tradition of cooperation provide a natural foundation for new forms of partnership. Today, academic and design cooperation is essential for heritage conservation, urban regeneration, and the training of architects – not merely as a response to external pressures, but, above all, as a conscious continuation of earlier exchanges. Unlike past transfers, which were usually one-way, current contacts take the form of a dialogue in which both sides are simultaneously senders and receivers. The focus is on European Union programmes (including the New European Bauhaus), joint research projects, student and staff mobility, and new teaching methods. Polish-French academic partnerships hold a special place: project teams, workshops, summer schools, dual PhD programmes, and exchanges between universities, cultural institutions and professional communities. Reflection on the transformation of existing resources remains a live issue, ranging from Viollet-le-Duc’s doctrine and Françoise Choay’s ideas to the approach encapsulated in the conference’s motto. The collaboration also extends to international competitions and projects."}
+        />
+        <Paragraph
+            pl={"Dorobek francuskich architektów o światowej renomie, takich jak Dominique Perrault, Christian de Portzamparc czy Jean Nouvel, jest punktem odniesienia dla europejskiej praktyki projektowej i kształcenia architektów, a wzajemne inspiracje trwają w warunkach globalizacji, coraz częściej poprzez obieg idei, wiedzy i metod niż przez bezpośrednią obecność twórców."}
+            en={"The body of work produced by world-renowned French architects such as Dominique Perrault, Christian de Portzamparc and Jean Nouvel serves as a benchmark for European design practice and architectural education, and this mutual inspiration continues in the context of globalisation, increasingly through the circulation of ideas, knowledge and methods rather than through the direct presence of the architects themselves."}
+        />
+        {/* Komitety Naukowy i Organizacyjny V edycji: dodać po Komunikacie 3. Listy z 2026 są w src/data/previous_editions/2026.tsx */}
     </>);
 }
