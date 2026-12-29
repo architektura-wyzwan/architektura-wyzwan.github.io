@@ -113,7 +113,7 @@ function Copyright() {
         pb: 2,
     }}>
         <Typography variant="body2">
-            Copyright © 2026 International Conference – ARCHITECTURE OF CHALLENGES – EXPERIMENT IN SPACE – THE SPACE OF EXPERIMENT. All rights reserved.
+            Copyright © 2027 International Conference – ARCHITECTURE OF CHALLENGES – POLISH-FRENCH RELATIONS. All rights reserved.
         </Typography>
     </Box>;
 }

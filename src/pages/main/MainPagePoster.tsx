@@ -206,17 +206,17 @@ function TextElement() {
             />
             <Translation
                 pl={<CenteredJustified sx={title_big_pl}
-                                       text={["EKSPERYMENT", "W", "PRZESTRZENI", "-", "PRZESTRZEŃ", "EKSPERYMENTU"]}/>}
+                                       text={["RELACJE", "POLSKO-FRANCUSKIE"]}/>}
                 en={<CenteredJustified sx={title_big}
-                                       text={["EXPERIMENT", "IN", "SPACE", "—", "THE", "SPACE", "OF", "EXPERIMENT"]}/>}
+                                       text={["POLISH-FRENCH", "RELATIONS"]}/>}
             />
         </Box>
         <Box>
             <Translation
                 pl={<CenteredJustified sx={title_small_pl}
-                                       text={["29.06", "–", "30.06.2026", "—", "IV", "Międzynarodowa", "Konferencja"]}/>}
+                                       text={["28.06", "–", "29.06.2027", "—", "V", "Międzynarodowa", "Konferencja"]}/>}
                 en={<CenteredJustified sx={title_small}
-                                       text={["29.06", "–", "30.06.2026", "—", "IV", "International", "Conference"]}/>}
+                                       text={["28.06", "–", "29.06.2027", "—", "V", "International", "Conference"]}/>}
             />
             <Typography variant="lighter" component="p" sx={{
                 textAlign: "justify",

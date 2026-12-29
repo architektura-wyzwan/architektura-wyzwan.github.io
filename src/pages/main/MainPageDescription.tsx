@@ -15,23 +15,21 @@ function Text() {
         <Stack>
             <Typography sx={{fontStyle: "italic"}}>
                 <Translation
-                pl="Architektura powstaje z pamięci, eksperymentu i wyobraźni."
-                en="Architecture emerges from memory, experiment, and imagination."/>
+                    pl="Przekształcanie jest szansą, by zrobić więcej i lepiej z tym, co już istnieje"
+                    en="Transformation is the opportunity to do more and better with what already exists."/>
             </Typography>
             <Typography variant="bolder" sx={{alignSelf: "flex-end", fontStyle: "italic"}}>
-                <Translation
-                    pl="w duchu myśli Aldo Rossiego, inspirowane A Scientific Autobiography (1981)"
-                    en="In the spirit of Aldo Rossi’s thought, inspired by A Scientific Autobiography (1981)."/>
+                Anne Lacaton (2021)
             </Typography>
         </Stack>
         <br/>
         <Paragraph
-            pl={"Architektura to jedna z najbardziej złożonych dziedzin sztuk użytkowych. Nie sprowadza się wyłącznie do kształtowania formy i rozmieszczenia funkcji; obejmuje również testowanie relacji między przestrzenią, działaniem a użytkownikiem. W działaniach projektowych w centrum zawsze znajduje się człowiek, a każdy projekt – w pewnym stopniu – stanowi proces eksperymentalny."}
-            en={"Architecture is one of the most complex fields of applied arts. It cannot be reduced merely to shaping form and arranging functions; it also involves testing the relationships between space, action, and the user. In design practice, the human being is always at the center, and every project – to some extent – constitutes an experimental process."}
+            pl={"Europa opiera się na wspólnych fundamentach kulturowych. Nawiązywanie relacji partnerskiej, będące jednym z podstawowych pojęć komunikacji międzyludzkiej, można odnieść nie tylko do więzi między poszczególnymi ludźmi, lecz także do związków między całymi społeczeństwami. Architektura, będąca przejawem kultury narodu, opiera się na komunikacji między członkami społeczeństwa. Wynika zarówno z relacji użytkownika i miejsca, jak i - między zasobami zgromadzonymi w przeszłości a tymi współczesnymi, a także między jednostką a wspólnotą. Architektura wykracza jednak poza wymianę doświadczeń i idei pomiędzy jednostką a społeczeństwem: obejmuje także rozległe relacje międzynarodowe, które mają istotne znaczenie dla samego procesu projektowania. Projektowanie jest bowiem nieustannym budowaniem przekazu znaczeniowego przy jednoczesnym poszukiwaniu równowagi między formą a funkcją, tradycją a nowoczesnością, pamięcią a teraźniejszością. Staje się w ten sposób dialogiem, przestrzenią wyzwań i poszukiwania nowych znaczeń. Wymaga gotowości do przekraczania utrwalonych podziałów w europejskiej przestrzeni kulturowej."}
+            en={"Europe is built on shared cultural foundations. The establishment of a partnership – one of the fundamental concepts of interpersonal communication – can be applied not only to the bonds between individuals, but also to the relationships between entire societies. Architecture, as a manifestation of a nation’s culture, is based on communication between members of society. It stems from both the relationship between the user and the place and the relationship between resources accumulated in the past and those of the present, as well as between the individual and the community. Architecture, however, goes beyond the exchange of experiences and ideas between the individual and society: it also encompasses extensive international relations, which are of significant importance to the design process itself. Design is, in fact, the constant construction of meaning whilst seeking a balance between form and function, tradition and modernity, memory and the present. In this way, it becomes a dialogue, a space for challenges and the search for new meanings. It requires a willingness to transcend established divisions within the European cultural landscape."}
         />
         <Paragraph
-            pl={"Traktowana jako pole eksperymentu, architektura wraz ze swoim obszarem oddziaływania przestaje być jedynie statycznym obiektem, a staje się przestrzenią zdarzeń. W takim ujęciu eksperyment pozwala ujawniać napięcia pomiędzy tym, co zaprojektowane, a tym, jak przestrzeń jest faktycznie użytkowana. Może także pełnić rolę narzędzia badania granic dyscypliny, prowokowania nowych sposobów doświadczania i współdzielenia przestrzeni oraz pogłębiania rozumienia rzeczywistości, która często przekracza materialne i pragmatyczne założenia projektowe."}
-            en={"When treated as a field of experimentation, architecture and its sphere of influence cease to be only static objects and become spaces of events. In this perspective, experimentation reveals tensions between what is designed and how space is actually used. It may also serve as a tool for examining the boundaries of the discipline, provoking new ways of experiencing and sharing space, and deepening the understanding of reality, which often exceeds material and pragmatic design assumptions."}
+            pl={"Ideę konferencji i jej tegoroczny temat, Architektura Wyzwań − Relacje polsko-francuskie, należy odczytywać właśnie w tym kontekście. Wyzwaniem jest nie tylko odpowiedź na problemy klimatyczne, przemiany społeczne czy dostosowanie edukacji architektonicznej do zmian gospodarczych, lecz także zdolność budowania relacji między ludźmi, kulturami i dyscyplinami naukowymi."}
+            en={"The concept behind the conference and this year’s theme, Architecture of Challenges – Polish-French Relations, should be understood precisely in this context. The challenge lies not only in responding to climate issues, social change, or adapting architectural education to economic shifts, but also in building relationships among people, cultures, and academic disciplines."}
         />
         <br/>
         <Link to={urls.current_edition}>
