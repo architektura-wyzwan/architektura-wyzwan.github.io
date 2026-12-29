@@ -138,18 +138,6 @@ export const organizers_committee: Speaker[] = [
         description_en: "MSc. Eng. Arch.; Faculty of Architecture, Warsaw University of Technology, jakub.pienkowski@pw.edu.pl",
     },
     {
-        image: "/static/About/Organizers/Ewa_Rombalska.jpg",
-        name: "Ewa Rombalska",
-        description_pl: "mgr inż. arch.; pełnomocnik Dyrektora Narodowego Instytutu Architektury i Urbanistyki, e.rombalska@niaiu.pl",
-        description_en: "MSc. Eng. Arch.; director's proxy of the National Institute of Architecture and Urban Planning, e.rombalska@niaiu.pl",
-    },
-    {
-        image: "/static/About/Organizers/Maria_Arno.jpeg",
-        name: "Maria Arno",
-        description_pl: "dr inż. arch.; Wydział Architektury Politechniki Warszawskiej, maria.arno@pw.edu.pl",
-        description_en: "PhD, Eng. Arch.; Faculty of Architecture, Warsaw University of Technology, maria.arno@pw.edu.pl",
-    },
-    {
         image: "/static/About/Organizers/Anna_Tofiluk.jpeg",
         name: "Anna Tofiluk",
         description_pl: "dr inż. arch.; Wydział Architektury Politechniki Warszawskiej, anna.tofiluk@pw.edu.pl",
